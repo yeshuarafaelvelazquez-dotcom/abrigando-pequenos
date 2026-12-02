@@ -993,6 +993,89 @@ footer .dsp{font-weight:600;letter-spacing:-.02em}
   .hero-stats>div{padding-right:.6rem;margin-right:.6rem}
   #chips .chip{padding:.45rem .55rem;font-size:.64rem}
 }
+
+/* ===== Aviso de privacidad: estilo de página legal profesional ===== */
+.aviso-doc{container-type:inline-size;color:var(--ink-2)}
+.aviso-scroll{border-color:var(--line-2);background:#0a0c17;border-radius:16px;scrollbar-width:thin;scrollbar-color:rgba(255,255,255,.18) transparent}
+.aviso-foot{background:#080a14;border-color:var(--line-2)}
+.aviso-doc .ap{padding:26px 20px 24px;font-size:.92rem;line-height:1.7;text-align:left}
+.aviso-doc .ap-kicker{font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.aviso-doc .ap h1,.aviso-scroll .ap h1{font-size:clamp(1.55rem,6cqi,2.5rem)!important;font-weight:600;letter-spacing:-.04em;line-height:1.05;margin:.55rem 0 .7rem;background:none;color:#fff;-webkit-text-fill-color:#fff}
+.aviso-doc .ap-lead{color:var(--mut);max-width:58ch;margin:0}
+.aviso-doc .ap-lead em{font-style:normal;color:var(--ink-2)}
+.aviso-doc .ap-meta{display:flex;flex-wrap:wrap;margin:22px 0 26px;border-block:1px solid var(--line)}
+.aviso-doc .ap-meta>div{padding:12px 22px 12px 0;margin-right:22px;border-right:1px solid var(--line)}
+.aviso-doc .ap-meta>div:last-child{border:0;margin:0}
+.aviso-doc .ap-meta dt{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mut-2)}
+.aviso-doc .ap-meta dd{color:var(--ink);font-weight:500;font-size:.86rem;margin-top:2px}
+.aviso-doc .ap-sum{border:1px solid var(--line-2);border-radius:18px;padding:18px 18px 8px;margin-bottom:30px;background:linear-gradient(180deg,rgba(159,232,255,.05),rgba(255,255,255,.015))}
+.aviso-doc .ap-sum h2{display:block;font-family:var(--mono);font-size:.68rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--ice);margin:0 0 10px}
+.aviso-doc .ap-sum ul{list-style:none;padding:0;margin:0;display:grid;gap:0 22px}
+.aviso-doc .ap-sum li{display:grid;grid-template-columns:30px 1fr;gap:10px;align-items:start;margin:0;padding:10px 0;border-top:1px solid var(--line)}
+.aviso-doc .ap-sum li:first-child{border-top:0}
+.aviso-doc .ap-sum li i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:.8rem;color:var(--ice);background:rgba(159,232,255,.08);border:1px solid rgba(159,232,255,.18)}
+.aviso-doc .ap-sum li p{margin:0;font-size:.88rem;line-height:1.5;color:var(--mut)}
+.aviso-doc .ap-sum li b{color:#fff;font-weight:600}
+.aviso-doc .ap-toc{margin-bottom:8px}
+.aviso-doc .ap-toc>p{font-family:var(--mono);font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mut-2);margin:0 0 8px}
+.aviso-doc .ap-toc ol{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 16px;counter-reset:toc}
+.aviso-doc .ap-toc li{margin:0;counter-increment:toc}
+.aviso-doc .ap-toc button{display:flex;gap:10px;width:100%;padding:7px 0;border:0;background:none;color:var(--mut);font:inherit;font-size:.84rem;text-align:left;cursor:pointer;transition:color .2s ease}
+.aviso-doc .ap-toc button::before{content:counter(toc,decimal-leading-zero);font-family:var(--mono);font-size:.72rem;color:var(--mut-2);padding-top:1px}
+.aviso-doc .ap-toc button:hover{color:#fff}
+.aviso-doc .ap-intro{color:var(--mut);margin:18px 0 6px}
+.aviso-doc .ap-sec{padding:24px 0 8px;border-top:1px solid var(--line);scroll-margin-top:96px}
+.aviso-doc .ap-sec h2{display:flex;gap:12px;align-items:baseline;font-size:1.05rem;font-weight:600;letter-spacing:-.02em;line-height:1.3;color:#fff;margin:0 0 .7rem}
+.aviso-doc .ap-n{flex:none;font-family:var(--mono);font-size:.72rem;font-weight:500;color:var(--mut-2);letter-spacing:.04em;width:auto;height:auto;background:none;display:inline}
+.aviso-doc .ap-sec p{margin:.55rem 0}
+.aviso-doc .ap-sec ul{list-style:none;padding:0;margin:.5rem 0}
+.aviso-doc .ap-sec li{position:relative;padding-left:18px;margin:.3rem 0}
+.aviso-doc .ap-sec li::before{content:"";position:absolute;left:2px;top:.72em;width:6px;height:1px;background:var(--mut)}
+.aviso-doc .ap-rows{margin:0}
+.aviso-doc .ap-rows>div{padding:12px 0;border-top:1px dashed var(--line)}
+.aviso-doc .ap-rows>div:first-child{border-top:0;padding-top:0}
+.aviso-doc .ap-rows dt{font-weight:600;color:var(--ink);font-size:.88rem;margin-bottom:2px}
+.aviso-doc .ap-rows dd p,.aviso-doc .ap-rows dd ul{margin:0}
+.aviso-doc .ap-callout{padding:12px 14px;border-left:2px solid var(--warm);background:rgba(255,199,120,.06);border-radius:0 10px 10px 0}
+.aviso-doc .ap-facts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0}
+.aviso-doc .ap-facts>div{border:1px solid var(--line-2);border-radius:12px;padding:10px 12px;background:rgba(255,255,255,.02)}
+.aviso-doc .ap-facts b{display:block;color:#fff;font-weight:600;font-size:1.05rem;letter-spacing:-.02em}
+.aviso-doc .ap-facts span{font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.aviso-doc .ap-contact{display:flex;gap:14px;align-items:flex-start;margin:26px 0 18px;padding:16px;border:1px solid var(--line-2);border-radius:16px;background:rgba(255,255,255,.025)}
+.aviso-doc .ap-contact>i{flex:none;width:36px;height:36px;border-radius:10px;display:grid;place-items:center;color:#070914;background:#f4f6fd}
+.aviso-doc .ap-contact b{color:#fff;font-weight:600}
+.aviso-doc .ap-contact p{margin:.2rem 0 0;color:var(--mut)}
+.aviso-doc a{color:var(--ice);text-underline-offset:3px}
+.aviso-doc strong{color:var(--ink);font-weight:600}
+.aviso-doc .ap-note{font-size:.8rem;color:var(--mut);margin:0 0 14px}
+.aviso-doc .ap-actions{display:flex;flex-wrap:wrap;gap:8px}
+.aviso-doc .ap-btn,.aviso-doc .ap-ghost{display:inline-flex;align-items:center;gap:.5rem;height:44px;padding:0 1.15rem;margin:0;border-radius:999px;font:inherit;font-size:.88rem;font-weight:600;cursor:pointer;transition:transform .16s var(--ease-out),background-color .2s ease}
+.aviso-doc .ap-btn{border:0;background:#f4f6fd;color:#070914;box-shadow:inset 0 1px 0 #fff}
+.aviso-doc .ap-ghost{border:1px solid var(--line-2);background:transparent;color:var(--ink)}
+.aviso-doc .ap-btn:active,.aviso-doc .ap-ghost:active{transform:scale(.97)}
+@media (hover:hover) and (pointer:fine){.aviso-doc .ap-ghost:hover{background:rgba(255,255,255,.06)}.aviso-doc .ap-btn:hover{background:#fff}}
+@container (min-width:520px){.aviso-doc .ap-sum ul{grid-template-columns:1fr 1fr}.aviso-doc .ap-sum li:nth-child(2){border-top:0}}
+@container (min-width:720px){
+  .aviso-doc .ap{padding:52px 52px 44px;font-size:.95rem}
+  .aviso-doc .ap-body{display:grid;grid-template-columns:190px minmax(0,1fr);gap:44px}
+  .aviso-doc .ap-toc{position:sticky;top:96px;align-self:start}
+  .aviso-doc .ap-toc ol{grid-template-columns:1fr}
+  .aviso-doc .ap-intro{margin-top:0}
+  .aviso-doc .ap-rows>div{display:grid;grid-template-columns:150px 1fr;gap:16px}
+}
+@container (max-width:380px){.aviso-doc .ap-facts{grid-template-columns:1fr}}
+@container (max-width:519px){
+  .aviso-doc .ap-meta{display:block;padding:4px 0}
+  .aviso-doc .ap-meta>div{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:8px 0;margin:0;border:0}
+  .aviso-doc .ap-meta>div+div{border-top:1px dashed var(--line)}
+  .aviso-doc .ap-meta dd{margin:0;text-align:right;font-size:.82rem}
+  .aviso-doc .ap h1,.aviso-scroll .ap h1{font-size:1.5rem!important}
+  .aviso-doc .ap-lead{font-size:.88rem}
+  .aviso-doc .ap-kicker{letter-spacing:.1em}
+}
+.aviso-doc .ap{--mut:#8a92b2}
+.aviso-doc .ap-sec h2 .ap-n{width:auto;height:auto;border-radius:0;background:none;display:inline;color:var(--mut-2);font-size:.72rem}
+@media print{.aviso-doc .ap{color:#000}.aviso-doc .ap h1,.aviso-doc .ap-sec h2,.aviso-doc strong{color:#000;-webkit-text-fill-color:#000}.aviso-doc .ap-toc,.aviso-doc .ap-actions{display:none}}
 </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-cyan-300 selection:text-slate-900">
@@ -1250,83 +1333,132 @@ footer .dsp{font-weight:600;letter-spacing:-.02em}
 </div>
 
 <template id="aviso-tpl">
-<div class="ap-top"></div>
-<div class="ap-wrap">
-  <span class="ap-kicker">Abrigando Pequeños, Creando Momentos</span>
-  <h1>Aviso de privacidad integral</h1>
-  <p class="ap-meta">Última actualización: <span class="cfg-fecha"></span></p>
-  <p>En cumplimiento de la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</strong> (publicada en el Diario Oficial de la Federación el 20 de marzo de 2025), te informamos cómo tratamos los datos personales que se recaban en el sitio de la campaña <em>“Abrigando Pequeños, Creando Momentos”</em>.</p>
+<article class="ap">
+  <header class="ap-head">
+    <p class="ap-kicker">Legal · Abrigando Pequeños</p>
+    <h1>Aviso de privacidad integral</h1>
+    <p class="ap-lead">Cómo recabamos, usamos y protegemos los datos personales en la campaña <em>“Abrigando Pequeños, Creando Momentos”</em>.</p>
+    <dl class="ap-meta">
+      <div><dt>Última actualización</dt><dd class="cfg-fecha"></dd></div>
+      <div><dt>Responsable</dt><dd class="cfg-resp"></dd></div>
+      <div><dt>Marco legal</dt><dd>LFPDPPP · DOF 20/03/2025</dd></div>
+    </dl>
+  </header>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">1</span> Identidad y domicilio del responsable</h2>
-    <p><strong class="cfg-resp"></strong> (en adelante, “el Colegio”), con domicilio en <span class="cfg-dom"></span>, es responsable del tratamiento de tus datos personales.</p>
-    <p>Contacto para temas de privacidad: <span class="cfg-mail"></span><span class="cfg-tel-wrap"> · Tel. <span class="cfg-tel"></span></span>.</p>
-  </section>
-
-  <section class="ap-card">
-    <h2><span class="ap-n">2</span> Datos personales que tratamos</h2>
-    <p><strong>De las personas que donan:</strong></p>
+  <section class="ap-sum" aria-label="Resumen del aviso">
+    <h2>En resumen</h2>
     <ul>
-      <li>Nombre completo.</li>
-      <li>Número de teléfono.</li>
-      <li>Tipo de donación elegida (chamarra, cobija o kit completo) y el niño al que apoya.</li>
-      <li>Mensaje de aliento, si decides escribirlo.</li>
-      <li>Fecha y hora del registro, y la constancia de que aceptaste este aviso.</li>
+      <li><i class="fa-regular fa-user"></i><p><b>Solo lo necesario.</b> Tu nombre, tu teléfono y lo que decides donar.</p></li>
+      <li><i class="fa-solid fa-bullseye"></i><p><b>Un solo uso.</b> Coordinar tu donación. Nada de publicidad ni boletines.</p></li>
+      <li><i class="fa-solid fa-lock"></i><p><b>No los compartimos.</b> Solo el comité organizador tiene acceso.</p></li>
+      <li><i class="fa-solid fa-scale-balanced"></i><p><b>Tú decides.</b> Puedes consultarlos, corregirlos o borrarlos; respondemos en 20 días.</p></li>
     </ul>
-    <p><strong>De los niños beneficiarios:</strong> nombre, edad y las prendas que han recibido. Estos datos los proporcionan sus madres, padres o tutores, quienes autorizan su participación en la campaña. En el sitio público <strong>solo se muestra el primer nombre con la inicial del apellido y la edad</strong>. No se publican fotografías: cada niño aparece representado por una ilustración genérica que no refleja su apariencia real.</p>
-    <p><strong>Datos sensibles:</strong> no recabamos datos personales sensibles (como salud, origen étnico, creencias religiosas u opiniones políticas). Te pedimos no incluirlos en tu mensaje de aliento.</p>
   </section>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">3</span> Finalidades del tratamiento</h2>
-    <p>Tus datos se usan exclusivamente para estas <strong>finalidades necesarias</strong>, que dan origen a tu participación en la campaña y requieren tu consentimiento, el cual otorgas al marcar la casilla del formulario:</p>
-    <ul>
-      <li>Registrar tu donación y apartar la prenda que elegiste para el niño.</li>
-      <li>Evitar que dos personas donen la misma prenda al mismo niño.</li>
-      <li>Contactarte para coordinar la entrega de la donación.</li>
-      <li>Hacer llegar al niño tu mensaje de aliento, si lo escribiste.</li>
-    </ul>
-    <p>Además, se publica en el sitio de manera agregada cuántas prendas se han reunido, <strong>sin mostrar tu nombre ni tu teléfono</strong>.</p>
-    <p><strong>No hay finalidades secundarias:</strong> tus datos no se usan para publicidad, mercadotecnia, boletines ni para ningún fin distinto de los anteriores. Si en el futuro quisiéramos usarlos para otra finalidad, te pediríamos de nuevo tu consentimiento.</p>
-  </section>
+  <div class="ap-body">
+    <nav class="ap-toc" aria-label="Contenido del aviso">
+      <p>Contenido</p>
+      <ol>
+        <li><button type="button" data-go="1">Responsable</button></li>
+        <li><button type="button" data-go="2">Datos que tratamos</button></li>
+        <li><button type="button" data-go="3">Finalidades</button></li>
+        <li><button type="button" data-go="4">Limitar el uso</button></li>
+        <li><button type="button" data-go="5">Derechos ARCO</button></li>
+        <li><button type="button" data-go="6">Terceros</button></li>
+        <li><button type="button" data-go="7">Conservación</button></li>
+        <li><button type="button" data-go="8">Cambios</button></li>
+      </ol>
+    </nav>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">4</span> Opciones para limitar el uso o divulgación de tus datos</h2>
-    <p>Puedes pedir en cualquier momento que limitemos el uso de tus datos, o revocar tu consentimiento, escribiendo a <span class="cfg-mail"></span>. Si revocas tu consentimiento antes de la entrega, es posible que ya no podamos coordinar tu donación.</p>
-    <p>El acceso a la hoja de registros está restringido al comité organizador de la campaña.</p>
-  </section>
+    <div class="ap-main">
+      <p class="ap-intro">En cumplimiento de la <strong>Ley Federal de Protección de Datos Personales en Posesión de los Particulares</strong> (publicada en el Diario Oficial de la Federación el 20 de marzo de 2025), te informamos cómo tratamos los datos personales que se recaban en el sitio de la campaña.</p>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">5</span> Derechos ARCO: acceso, rectificación, cancelación y oposición</h2>
-    <p>Tú (o tu representante legal) puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> si son incorrectos, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su tratamiento. Para hacerlo, envía un correo a <span class="cfg-mail"></span> con:</p>
-    <ul>
-      <li>Tu nombre y un medio para responderte.</li>
-      <li>Un documento que acredite tu identidad o, en su caso, la de tu representante.</li>
-      <li>La descripción clara del derecho que quieres ejercer y de los datos involucrados.</li>
-    </ul>
-    <p>Te responderemos en un plazo máximo de <strong>20 días</strong> desde que recibamos tu solicitud. Si procede, la haremos efectiva dentro de los <strong>15 días</strong> siguientes. Ambos plazos podrán ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen. Ejercer estos derechos es <strong>gratuito</strong>.</p>
-    <p>Si consideras que tus derechos no fueron atendidos, puedes acudir a la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>, autoridad en materia de protección de datos personales en posesión de particulares: <a href="https://www.gob.mx/buengobierno" target="_blank" rel="noopener">gob.mx/buengobierno</a>.</p>
-  </section>
+      <section class="ap-sec" data-sec="1">
+        <h2><span class="ap-n">01</span>Identidad y domicilio del responsable</h2>
+        <p><strong class="cfg-resp"></strong> (en adelante, “el Colegio”), con domicilio en <span class="cfg-dom"></span>, es responsable del tratamiento de tus datos personales.</p>
+        <p>Contacto para temas de privacidad: <span class="cfg-mail"></span><span class="cfg-tel-wrap"> · Tel. <span class="cfg-tel"></span></span>.</p>
+      </section>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">6</span> Transferencias y servicios de terceros</h2>
-    <p><strong>No transferimos tus datos personales</strong> a terceros. Los registros se guardan en una hoja de cálculo de <strong>Google Sheets</strong>, un servicio que utilizamos únicamente como herramienta de almacenamiento. Google trata la información conforme a sus propias condiciones de servicio, sin usarla para las finalidades de esta campaña.</p>
-    <p>El sitio no usa cookies propias ni herramientas de rastreo o publicidad. Para mostrar tipografías e íconos se cargan recursos de servicios externos (Google Fonts, cdnjs y Tailwind CSS), que pueden registrar datos técnicos de tu conexión, como tu dirección IP.</p>
-  </section>
+      <section class="ap-sec" data-sec="2">
+        <h2><span class="ap-n">02</span>Datos personales que tratamos</h2>
+        <dl class="ap-rows">
+          <div><dt>Personas que donan</dt><dd><ul>
+            <li>Nombre completo.</li>
+            <li>Número de teléfono.</li>
+            <li>Tipo de donación elegida (chamarra, cobija o kit completo) y el niño al que apoya.</li>
+            <li>Mensaje de aliento, si decides escribirlo.</li>
+            <li>Fecha y hora del registro, y la constancia de que aceptaste este aviso.</li>
+          </ul></dd></div>
+          <div><dt>Niños beneficiarios</dt><dd><p>Nombre, edad y las prendas que han recibido. Estos datos los proporcionan sus madres, padres o tutores, quienes autorizan su participación en la campaña. En el sitio público <strong>solo se muestra el primer nombre con la inicial del apellido y la edad</strong>. No se publican fotografías: cada niño aparece representado por una ilustración genérica que no refleja su apariencia real.</p></dd></div>
+          <div><dt>Datos sensibles</dt><dd><p>No recabamos datos personales sensibles (como salud, origen étnico, creencias religiosas u opiniones políticas). Te pedimos no incluirlos en tu mensaje de aliento.</p></dd></div>
+        </dl>
+      </section>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">7</span> Conservación y seguridad</h2>
-    <p>Conservaremos tus datos solo durante la campaña y hasta <strong><span class="cfg-plazo"></span></strong> después de concluida. Pasado ese tiempo, los eliminaremos de la hoja de registros. Mientras tanto, protegemos la información limitando su acceso al comité organizador.</p>
-  </section>
+      <section class="ap-sec" data-sec="3">
+        <h2><span class="ap-n">03</span>Finalidades del tratamiento</h2>
+        <p>Tus datos se usan exclusivamente para estas <strong>finalidades necesarias</strong>, que dan origen a tu participación en la campaña y requieren tu consentimiento, el cual otorgas al marcar la casilla del formulario:</p>
+        <ul>
+          <li>Registrar tu donación y apartar la prenda que elegiste para el niño.</li>
+          <li>Evitar que dos personas donen la misma prenda al mismo niño.</li>
+          <li>Contactarte para coordinar la entrega de la donación.</li>
+          <li>Hacer llegar al niño tu mensaje de aliento, si lo escribiste.</li>
+        </ul>
+        <p>Además, se publica en el sitio de manera agregada cuántas prendas se han reunido, <strong>sin mostrar tu nombre ni tu teléfono</strong>.</p>
+        <p class="ap-callout"><strong>No hay finalidades secundarias:</strong> tus datos no se usan para publicidad, mercadotecnia, boletines ni para ningún fin distinto de los anteriores. Si en el futuro quisiéramos usarlos para otra finalidad, te pediríamos de nuevo tu consentimiento.</p>
+      </section>
 
-  <section class="ap-card">
-    <h2><span class="ap-n">8</span> Cambios a este aviso de privacidad</h2>
-    <p>Cualquier cambio a este aviso se publicará en esta misma página, indicando la fecha de la última actualización. Te recomendamos revisarla periódicamente.</p>
-  </section>
+      <section class="ap-sec" data-sec="4">
+        <h2><span class="ap-n">04</span>Opciones para limitar el uso o divulgación de tus datos</h2>
+        <p>Puedes pedir en cualquier momento que limitemos el uso de tus datos, o revocar tu consentimiento, escribiendo a <span class="cfg-mail"></span>. Si revocas tu consentimiento antes de la entrega, es posible que ya no podamos coordinar tu donación.</p>
+        <p>El acceso a la hoja de registros está restringido al comité organizador de la campaña.</p>
+      </section>
 
-  <p class="ap-note">Al registrar tu donación y marcar la casilla de aceptación en el formulario, otorgas tu consentimiento para el tratamiento de tus datos conforme a este aviso.</p>
-  <button type="button" class="ap-btn ap-aceptar" onclick="cerrarAviso(true)" style="border:0;cursor:pointer;font:inherit;font-weight:800"><i class="fa-solid fa-check"></i> Acepto el aviso</button><button type="button" class="ap-ghost" onclick="cerrarAviso()"><i class="fa-solid fa-chevron-up"></i> Cerrar aviso</button>
-</div>
+      <section class="ap-sec" data-sec="5">
+        <h2><span class="ap-n">05</span>Derechos ARCO: acceso, rectificación, cancelación y oposición</h2>
+        <p>Tú (o tu representante legal) puedes <strong>acceder</strong> a tus datos, <strong>rectificarlos</strong> si son incorrectos, <strong>cancelarlos</strong> u <strong>oponerte</strong> a su tratamiento. Para hacerlo, envía un correo a <span class="cfg-mail"></span> con:</p>
+        <ul>
+          <li>Tu nombre y un medio para responderte.</li>
+          <li>Un documento que acredite tu identidad o, en su caso, la de tu representante.</li>
+          <li>La descripción clara del derecho que quieres ejercer y de los datos involucrados.</li>
+        </ul>
+        <div class="ap-facts">
+          <div><b>20 días</b><span>para responderte</span></div>
+          <div><b>15 días</b><span>para hacerlo efectivo</span></div>
+          <div><b>Gratuito</b><span>sin costo alguno</span></div>
+        </div>
+        <p>Te responderemos en un plazo máximo de <strong>20 días</strong> desde que recibamos tu solicitud. Si procede, la haremos efectiva dentro de los <strong>15 días</strong> siguientes. Ambos plazos podrán ampliarse una sola vez por un periodo igual cuando las circunstancias lo justifiquen. Ejercer estos derechos es <strong>gratuito</strong>.</p>
+        <p>Si consideras que tus derechos no fueron atendidos, puedes acudir a la <strong>Secretaría Anticorrupción y Buen Gobierno</strong>, autoridad en materia de protección de datos personales en posesión de particulares: <a href="https://www.gob.mx/buengobierno" target="_blank" rel="noopener">gob.mx/buengobierno</a>.</p>
+      </section>
+
+      <section class="ap-sec" data-sec="6">
+        <h2><span class="ap-n">06</span>Transferencias y servicios de terceros</h2>
+        <p><strong>No transferimos tus datos personales</strong> a terceros. Los registros se guardan en una hoja de cálculo de <strong>Google Sheets</strong>, un servicio que utilizamos únicamente como herramienta de almacenamiento. Google trata la información conforme a sus propias condiciones de servicio, sin usarla para las finalidades de esta campaña.</p>
+        <p>El sitio no usa cookies propias ni herramientas de rastreo o publicidad. Para mostrar tipografías e íconos se cargan recursos de servicios externos (Google Fonts y cdnjs), que pueden registrar datos técnicos de tu conexión, como tu dirección IP.</p>
+      </section>
+
+      <section class="ap-sec" data-sec="7">
+        <h2><span class="ap-n">07</span>Conservación y seguridad</h2>
+        <p>Conservaremos tus datos solo durante la campaña y hasta <strong><span class="cfg-plazo"></span></strong> después de concluida. Pasado ese tiempo, los eliminaremos de la hoja de registros. Mientras tanto, protegemos la información limitando su acceso al comité organizador.</p>
+      </section>
+
+      <section class="ap-sec" data-sec="8">
+        <h2><span class="ap-n">08</span>Cambios a este aviso de privacidad</h2>
+        <p>Cualquier cambio a este aviso se publicará en esta misma página, indicando la fecha de la última actualización. Te recomendamos revisarla periódicamente.</p>
+      </section>
+
+      <aside class="ap-contact">
+        <i class="fa-regular fa-envelope"></i>
+        <div><b>¿Dudas sobre tus datos?</b><p>Escríbenos a <span class="cfg-mail"></span> y te respondemos personalmente.</p></div>
+      </aside>
+
+      <p class="ap-note">Al registrar tu donación y marcar la casilla de aceptación en el formulario, otorgas tu consentimiento para el tratamiento de tus datos conforme a este aviso.</p>
+      <div class="ap-actions">
+        <button type="button" class="ap-btn ap-aceptar" onclick="cerrarAviso(true)"><i class="fa-solid fa-check"></i> Acepto el aviso</button>
+        <button type="button" class="ap-ghost" onclick="cerrarAviso()"><i class="fa-solid fa-chevron-up"></i> Cerrar aviso</button>
+      </div>
+    </div>
+  </div>
+</article>
 </template>
 
 <script>
@@ -1456,6 +1588,15 @@ function cerrarAviso(aceptar){
   if(aceptar){ const c=document.getElementById('acepto'); c.checked = true; c.focus({preventScroll:true}); }
   return cerrado;
 }
+
+// Índice del aviso: salta a la sección, dentro del recuadro con scroll o en la página
+document.addEventListener('click',e=>{
+  const b=e.target.closest('.ap-toc [data-go]'); if(!b) return;
+  const doc=b.closest('.aviso-doc'), t=doc && doc.querySelector(`[data-sec="${b.dataset.go}"]`); if(!t) return;
+  const beh = REDUCED ? 'auto' : 'smooth';
+  if(doc.classList.contains('aviso-scroll')) doc.scrollTo({top: doc.scrollTop + t.getBoundingClientRect().top - doc.getBoundingClientRect().top - 8, behavior: beh});
+  else t.scrollIntoView({behavior: beh, block: 'start'});
+});
 document.querySelectorAll('img[data-logo]').forEach(img=>img.src=document.getElementById('cardnav').dataset.logo);
 
 
