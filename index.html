@@ -1076,6 +1076,67 @@ footer .dsp{font-weight:600;letter-spacing:-.02em}
 .aviso-doc .ap{--mut:#8a92b2}
 .aviso-doc .ap-sec h2 .ap-n{width:auto;height:auto;border-radius:0;background:none;display:inline;color:var(--mut-2);font-size:.72rem}
 @media print{.aviso-doc .ap{color:#000}.aviso-doc .ap h1,.aviso-doc .ap-sec h2,.aviso-doc strong{color:#000;-webkit-text-fill-color:#000}.aviso-doc .ap-toc,.aviso-doc .ap-actions{display:none}}
+
+/* ===== Menú esencial ===== */
+.cn-wrap{padding:12px 16px 0}
+.tn{position:relative;max-width:1180px;margin:0 auto;height:60px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px;padding:0 8px 0 14px;
+  border-radius:999px;background:rgba(9,11,22,.62);-webkit-backdrop-filter:blur(18px) saturate(1.5);backdrop-filter:blur(18px) saturate(1.5);
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),inset 0 1px 0 rgba(255,255,255,.06),0 18px 40px -24px rgba(0,0,0,.9);pointer-events:auto}
+.tn-logo{display:inline-flex;align-items:center;gap:10px;color:#fff;text-decoration:none;justify-self:start;min-width:0}
+.tn-logo img{height:34px;width:auto;flex:none}
+.tn-logo span{font-weight:600;font-size:.92rem;letter-spacing:-.02em;white-space:nowrap}
+.tn-links{display:flex;gap:4px;list-style:none;margin:0;padding:0}
+.tn .navlink{display:block;padding:.5rem .9rem;border-radius:999px;color:var(--mut);font-size:.9rem;font-weight:500;text-decoration:none;transition:color .2s ease,background-color .2s ease}
+.tn .navlink::after{content:none}
+.tn .navlink:hover{color:#fff;background:rgba(255,255,255,.05)}
+.tn .navlink.on{color:#fff;background:rgba(255,255,255,.07)}
+.tn-end{display:flex;align-items:center;gap:6px;justify-self:end}
+.tn-cta{display:inline-flex;align-items:center;gap:.5rem;height:44px;padding:0 1.15rem;border-radius:999px;background:#f4f6fd;color:#070914;font-weight:600;font-size:.9rem;text-decoration:none;
+  box-shadow:inset 0 1px 0 #fff,0 6px 20px -8px rgba(159,232,255,.5);transition:transform .16s var(--ease-out),background-color .2s ease}
+.tn-cta:hover{background:#fff}.tn-cta:active{transform:scale(.97)}
+.tn-burger{display:none;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.05);cursor:pointer;position:relative}
+.tn-burger span{position:absolute;left:14px;right:14px;height:1.5px;border-radius:2px;background:#fff;transition:transform .25s var(--ease-out),top .25s var(--ease-out)}
+.tn-burger span:first-child{top:18px}.tn-burger span:last-child{top:25px}
+.tn.open .tn-burger span:first-child{top:21.5px;transform:rotate(45deg)}
+.tn.open .tn-burger span:last-child{top:21.5px;transform:rotate(-45deg)}
+.tn-sheet{position:absolute;left:0;right:0;top:calc(100% + 8px);list-style:none;margin:0;padding:8px;border-radius:22px;background:rgba(9,11,22,.92);
+  -webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);box-shadow:inset 0 0 0 1px rgba(255,255,255,.08),0 24px 50px -20px rgba(0,0,0,.9);
+  transform-origin:top right;animation:tnIn .2s var(--ease-out)}
+.tn-sheet[hidden]{display:none}
+.tn-sheet .navlink{padding:.9rem 1rem;border-radius:14px;font-size:1rem;color:var(--ink)}
+@keyframes tnIn{from{opacity:0;transform:translateY(-4px) scale(.98)}}
+#hdr.scrolled .tn{background:rgba(9,11,22,.8)}
+@media (max-width:860px){
+  .tn{grid-template-columns:1fr auto;padding:0 6px 0 12px}
+  .tn-links{display:none}
+  .tn-burger{display:block}
+}
+@media (max-width:400px){.tn-logo span{display:none}.cn-wrap{padding:8px 8px 0}}
+@media (prefers-reduced-motion:reduce){.tn-sheet{animation:none}}
+
+/* ===== Escenario integrado: sin marco ni ventana ===== */
+#ninos-section{overflow-x:clip}
+.stg{width:100vw;max-width:none;margin-left:calc(50% - 50vw);border:0;border-radius:0;box-shadow:none;height:560px;
+  background:radial-gradient(38% 60% at 62% 64%,color-mix(in srgb,var(--hue) 22%,transparent) 0,transparent 70%),
+             radial-gradient(34% 26% at 62% 82%,color-mix(in srgb,var(--hue2) 24%,transparent) 0,transparent 72%)}
+.stg::before{background:none}
+.stg::after{left:10%;right:10%;opacity:.7;-webkit-mask-image:radial-gradient(45% 55% at 58% 55%,#000,transparent 80%);mask-image:radial-gradient(45% 55% at 58% 55%,#000,transparent 80%)}
+.stg-word{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.stg-track{-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.stg{-webkit-mask-image:linear-gradient(180deg,#000 90%,transparent);mask-image:linear-gradient(180deg,#000 90%,transparent)}
+.stg-bar{bottom:30px}
+@media (min-width:768px){.stg-it{bottom:96px}}
+.stg-info{left:max(16px,calc(50vw - 640px + 32px))}
+.stg-nav{right:max(16px,calc(50vw - 640px + 32px))}
+.stg-hint{display:none}
+.stg-bar{bottom:10px}
+@media (min-width:768px){.stg-it{bottom:84px}}
+#stage-wrap{margin-top:-12px}
+@media (max-width:767px){
+  .stg{height:auto;min-height:0}
+  .stg-info{left:auto}
+  .stg-nav{right:auto}
+}
 </style>
 </head>
 <body class="antialiased min-h-screen flex flex-col selection:bg-cyan-300 selection:text-slate-900">
@@ -2892,7 +2953,7 @@ document.getElementById('chips').addEventListener('click',e=>{
   renderChildren();
 });
 // Scroll: barra de progreso, encabezado compacto, botón flotante y sección activa
-const sections=['hero','nosotros-section','como-section','noticias-section','ninos-section'].map(id=>document.getElementById(id));
+const sections=['hero','ninos-section','avance-section','como-section','nosotros-section','galeria-section','noticias-section'].map(id=>document.getElementById(id));
 let ticking=false;
 addEventListener('scroll',()=>{ if(ticking) return; ticking=true; requestAnimationFrame(()=>{
   const max=document.documentElement.scrollHeight-innerHeight;
@@ -2926,17 +2987,31 @@ Dome.mount(document.getElementById('dome'));
 
 // Menú de arriba
 const verVista = v => document.querySelector(`#views [data-view="${v}"]`)?.click();
-CardNav.mount(document.getElementById('cardnav'), [
-  {label:'La campaña', description:'Qué hacemos, cómo ayudar y cuánto llevamos.', bg:'linear-gradient(160deg,#2b6bff 0%,#3a1fb8 100%)',
-   links:[{label:'Sobre nuestra causa',href:'#nosotros-section'},{label:'¿Cómo apadrinar?',href:'#como-section'},{label:'¿Cuánto llevamos?',href:'#avance-section'}]},
-  {label:'Los niños', description:'Elige a quién abrigar este invierno.', bg:'linear-gradient(160deg,#7a2cf0 0%,#c026d3 100%)',
-   links:[{label:'Conocer a los niños',href:'#ninos-section'},{label:'Le falta poco',href:'#ninos-section',action:()=>document.querySelector('#chips [data-f="Parcial"]')?.click()},
-          {label:'Necesitan abrigo',href:'#ninos-section',action:()=>document.querySelector('#chips [data-f="Disponible"]')?.click()}]},
-  {label:'Comunidad', description:'Noticias, momentos y cómo compartir la campaña.', bg:'linear-gradient(160deg,#0e7490 0%,#1d4ed8 100%)',
-   links:[{label:'Noticias',href:'#noticias-section'},{label:'Momentos que abrigan',href:'#galeria-section'},
-          {label:'Compartir por WhatsApp',href:'#',action:e=>{e.preventDefault(); window.open(document.getElementById('share-wa').href,'_blank','noopener');}},
-          {label:'Aviso de privacidad',href:'#aviso-footer',action:e=>abrirAviso(e,false)}]}
-]);
+
+/* Menú de arriba: solo lo esencial (logo, 3 enlaces y Apadrinar) */
+const TopNav = (()=>{
+  const LINKS=[['#ninos-section','Los niños'],['#como-section','Cómo apadrinar'],['#avance-section','Avance']];
+  function mount(host){
+    const li = LINKS.map(([h,t])=>`<li><a class="navlink" href="${h}">${t}</a></li>`).join('');
+    host.innerHTML = `<nav class="tn" aria-label="Principal">
+      <a href="#hero" class="tn-logo" aria-label="Colegio Monte Rosa, ir al inicio"><img src="${host.dataset.logo}" alt="" draggable="false"><span>Colegio Monte Rosa</span></a>
+      <ul class="tn-links">${li}</ul>
+      <div class="tn-end">
+        <a href="#ninos-section" class="tn-cta"><i class="fa-solid fa-hand-holding-heart"></i> Apadrinar</a>
+        <button type="button" class="tn-burger" aria-expanded="false" aria-controls="tn-sheet" aria-label="Abrir menú"><span></span><span></span></button>
+      </div>
+      <ul id="tn-sheet" class="tn-sheet" hidden>${li}</ul>
+    </nav>`;
+    const btn=host.querySelector('.tn-burger'), sheet=host.querySelector('.tn-sheet');
+    const set=open=>{ btn.setAttribute('aria-expanded',String(open)); btn.setAttribute('aria-label',open?'Cerrar menú':'Abrir menú'); sheet.hidden=!open; host.querySelector('.tn').classList.toggle('open',open); };
+    btn.addEventListener('click',()=>set(sheet.hidden));
+    sheet.addEventListener('click',e=>{ if(e.target.closest('a')) set(false); });
+    document.addEventListener('keydown',e=>{ if(e.key==='Escape' && !sheet.hidden){ set(false); btn.focus(); } });
+    document.addEventListener('click',e=>{ if(!sheet.hidden && !e.target.closest('.tn')) set(false); });
+  }
+  return {mount};
+})();
+TopNav.mount(document.getElementById('cardnav'));
 
 window.addEventListener('DOMContentLoaded',()=>{
   document.getElementById('hero-cold').insertAdjacentHTML('beforeend', cryHTML(0)); document.getElementById('hero-cold').setAttribute('style', ritmoFrio());
